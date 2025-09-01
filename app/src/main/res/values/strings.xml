@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Tienda de Controles</string>
+    <string name="Inicio">Inicio de Sesión</string>
+    <string name="usuario">Ingrese su nombre de usuario</string>
+    <string name="passw">Ingrese su contraseña</string>
+    <string name="Iniciar">Iniciar</string>
+    <string name="salir">Salir</string>
+    <string name="prod">Productos</string>
+    <string name="Info">Información</string>
+    <string name="si">Si</string>
+    <string name="no">No</string>
+    <string name="nombre">Ingrese su nombre completo</string>
+    <string name="tel">Ingrese su número de teléfono</string>
+    <string name="correo">Ingrese su correo </string>
+    <string name="dir">Ingrese su direeción</string>
+    <string name="metodo">Método de pago</string>
+    <string name="tarjetaC">Tarjeta de Crédito</string>
+    <string name="tarjetaD">Tarjeta de Débito</string>
+    <string name="transf">Transferencia</string>
+    <string name="finali">Finalizar Compra</string>
+    <string name="mensjae">
+        La compra fue cancelada. Recuerda que siempre puedes volver y aprovechar nuestras ofertas.
+    </string>
+
+</resources>

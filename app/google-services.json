@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866866003767",
+    "project_id": "notificacionesandroid-27e9d",
+    "storage_bucket": "notificacionesandroid-27e9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866866003767:android:01cacd25e4e53e12e0a4b2",
+        "android_client_info": {
+          "package_name": "com.example.practica_01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVQ5vi0X5kGdqiRWdIVw9cyYugh035big"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

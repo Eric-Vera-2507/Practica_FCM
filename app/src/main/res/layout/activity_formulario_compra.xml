@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FormularioCompra">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/barrainfo"
+        android:layout_width="433dp"
+        android:layout_height="74dp"
+        android:layout_marginTop="16dp"
+        android:background="?attr/colorPrimary"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/edtnombre"
+        android:layout_width="301dp"
+        android:layout_height="61dp"
+        android:layout_marginTop="32dp"
+        android:ems="10"
+        android:hint="@string/nombre"
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.531"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/barrainfo" />
+
+    <EditText
+        android:id="@+id/edtcorreo"
+        android:layout_width="299dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="64dp"
+        android:layout_marginBottom="40dp"
+        android:ems="10"
+        android:hint="@string/correo"
+        android:inputType="textEmailAddress"
+        app:layout_constraintBottom_toTopOf="@+id/edtTel"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtTel"
+        android:layout_width="305dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="64dp"
+        android:layout_marginBottom="56dp"
+        android:ems="10"
+        android:hint="@string/tel"
+        android:inputType="phone"
+        app:layout_constraintBottom_toTopOf="@+id/edtDir"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtDir"
+        android:layout_width="297dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="67dp"
+        android:layout_marginBottom="34dp"
+        android:ems="10"
+        android:hint="@string/dir"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/chgroup"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chgroup"
+        android:layout_width="197dp"
+        android:layout_height="176dp"
+        android:layout_marginEnd="164dp"
+        android:layout_marginBottom="72dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnFinal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/tcredito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/tarjetaC"
+            app:checkedIcon="@drawable/outline_check_circle_24"
+            app:checkedIconVisible="true"
+            app:chipIconVisible="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/tdebito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/tarjetaD"
+            app:checkedIcon="@drawable/outline_check_circle_24"
+            app:checkedIconVisible="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/transf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/transf"
+            app:checkedIcon="@drawable/outline_check_circle_24"
+            app:checkedIconVisible="true" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <Button
+        android:id="@+id/btnFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="137dp"
+        android:layout_marginBottom="98dp"
+        android:text="@string/finali"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
